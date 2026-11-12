@@ -1,0 +1,11 @@
+{
+  "description": "检索评测查询。每篇论文用同一组问题，写于查看检索结果之前。",
+  "templates": [
+    {"id": "datasets", "query": "Which datasets are used to train and evaluate the model?"},
+    {"id": "metrics", "query": "What evaluation metrics are used?"},
+    {"id": "llm_usage", "query": "How does the proposed approach use large language models?"},
+    {"id": "main_results", "query": "What are the main GMNER results compared with baseline methods?"},
+    {"id": "limitations", "query": "What are the limitations, weaknesses or error sources of the approach?"},
+    {"id": "future_work", "query": "What future research directions do the authors propose?"}
+  ]
+}

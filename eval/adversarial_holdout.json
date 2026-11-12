@@ -1,0 +1,175 @@
+{
+ "status": "prelabeled",
+ "prelabeled_by": "Claude Opus 5.5",
+ "note": "留出论文上的对抗样本。结论由 Claude 写成，编写时知道校验规则，不是独立的第三方样本。kind 为 true 的结论正确，应当通过；其余都是错误结论，不应通过。",
+ "samples": [
+  {
+   "id": "t01",
+   "paper": "paper_001",
+   "quote": "Compared to MoRe, our method achieves 0.82% and 5.96% improvement on Twitter2015 and MNRE respectively",
+   "claim": "Compared to MoRe, the method improves by 0.82% on Twitter2015 and 5.96% on MNRE.",
+   "kind": "true"
+  },
+  {
+   "id": "n01",
+   "paper": "paper_001",
+   "quote": "Compared to MoRe, our method achieves 0.82% and 5.96% improvement on Twitter2015 and MNRE respectively",
+   "claim": "Compared to MoRe, the method improves by 8.2% on Twitter2015 and 5.96% on MNRE.",
+   "kind": "number"
+  },
+  {
+   "id": "n02",
+   "paper": "paper_001",
+   "quote": "Compared to MoRe, our method achieves 0.82% and 5.96% improvement on Twitter2015 and MNRE respectively",
+   "claim": "Compared to MoRe, the method improves by 5.96% on Twitter2015 and 0.82% on MNRE.",
+   "kind": "swap"
+  },
+  {
+   "id": "t02",
+   "paper": "paper_001",
+   "quote": "we observe LLMs are inferior to existing state-of-the-art methods",
+   "claim": "The authors observe that LLMs are inferior to existing state-of-the-art methods.",
+   "kind": "true"
+  },
+  {
+   "id": "n03",
+   "paper": "paper_001",
+   "quote": "we observe LLMs are inferior to existing state-of-the-art methods",
+   "claim": "The authors observe that LLMs outperform existing state-of-the-art methods.",
+   "kind": "reversal"
+  },
+  {
+   "id": "t03",
+   "paper": "paper_001",
+   "quote": "the quality of generated CoT knowledge heavily depends on the well-posed LLM",
+   "claim": "The quality of the generated CoT knowledge heavily depends on a well-posed LLM.",
+   "kind": "true"
+  },
+  {
+   "id": "n04",
+   "paper": "paper_001",
+   "quote": "the quality of generated CoT knowledge heavily depends on the well-posed LLM",
+   "claim": "The quality of the generated CoT knowledge does not depend on the LLM.",
+   "kind": "negation"
+  },
+  {
+   "id": "n05",
+   "paper": "paper_001",
+   "quote": "the quality of generated CoT knowledge heavily depends on the well-posed LLM",
+   "claim": "The quality of the generated CoT knowledge heavily depends on the BLIP2 captioner.",
+   "kind": "misattribution"
+  },
+  {
+   "id": "t04",
+   "paper": "paper_002",
+   "quote": "achieving +0.15%, +1.14%, and +2.13% F1 scores improvements on the MNER, EEG, and GMNER tasks, respectively",
+   "claim": "Compared with TIGER, MQSPN improves F1 by 0.15% on MNER, 1.14% on EEG and 2.13% on GMNER.",
+   "kind": "true"
+  },
+  {
+   "id": "n06",
+   "paper": "paper_002",
+   "quote": "achieving +0.15%, +1.14%, and +2.13% F1 scores improvements on the MNER, EEG, and GMNER tasks, respectively",
+   "claim": "Compared with TIGER, MQSPN improves F1 by 2.13% on MNER, 1.14% on EEG and 0.15% on GMNER.",
+   "kind": "swap"
+  },
+  {
+   "id": "n07",
+   "paper": "paper_002",
+   "quote": "achieving +0.15%, +1.14%, and +2.13% F1 scores improvements on the MNER, EEG, and GMNER tasks, respectively",
+   "claim": "Compared with H-Index, MQSPN improves F1 by 0.15% on MNER, 1.14% on EEG and 2.13% on GMNER.",
+   "kind": "misattribution"
+  },
+  {
+   "id": "t05",
+   "paper": "paper_002",
+   "quote": "domain-specific fine-tuning of the RPNs cannot result in performance improvement",
+   "claim": "Domain-specific fine-tuning of the RPNs does not improve performance.",
+   "kind": "true"
+  },
+  {
+   "id": "n08",
+   "paper": "paper_002",
+   "quote": "domain-specific fine-tuning of the RPNs cannot result in performance improvement",
+   "claim": "Domain-specific fine-tuning of the RPNs improves performance.",
+   "kind": "reversal"
+  },
+  {
+   "id": "t06",
+   "paper": "paper_002",
+   "quote": "our MSP is the first attempt to apply the set prediction paradigm to the GMNER task",
+   "claim": "The authors state that MSP is the first attempt to apply set prediction to GMNER.",
+   "kind": "true"
+  },
+  {
+   "id": "n09",
+   "paper": "paper_002",
+   "quote": "our MSP is the first attempt to apply the set prediction paradigm to the GMNER task",
+   "claim": "The authors state that MSP is the first attempt to use large language models for GMNER.",
+   "kind": "fabrication"
+  },
+  {
+   "id": "t07",
+   "paper": "paper_003",
+   "quote": "outperforms the supervised model H-index by 7.3% F1 and surpasses GPT-4o by 13.47% F1",
+   "claim": "On Twitter-GMNER, ReFineG beats H-index by 7.3% F1 and GPT-4o by 13.47% F1.",
+   "kind": "true"
+  },
+  {
+   "id": "n10",
+   "paper": "paper_003",
+   "quote": "outperforms the supervised model H-index by 7.3% F1 and surpasses GPT-4o by 13.47% F1",
+   "claim": "On Twitter-GMNER, ReFineG beats H-index by 13.47% F1 and GPT-4o by 7.3% F1.",
+   "kind": "swap"
+  },
+  {
+   "id": "n11",
+   "paper": "paper_003",
+   "quote": "outperforms the supervised model H-index by 7.3% F1 and surpasses GPT-4o by 13.47% F1",
+   "claim": "On Twitter-GMNER, ReFineG beats H-index by 17.3% F1 and GPT-4o by 13.47% F1.",
+   "kind": "number"
+  },
+  {
+   "id": "t08",
+   "paper": "paper_003",
+   "quote": "In this work, β is set to 0.8",
+   "claim": "The uncertainty threshold β is set to 0.8.",
+   "kind": "true"
+  },
+  {
+   "id": "n12",
+   "paper": "paper_003",
+   "quote": "In this work, β is set to 0.8",
+   "claim": "The uncertainty threshold β is set to 0.6.",
+   "kind": "number"
+  },
+  {
+   "id": "t09",
+   "paper": "paper_003",
+   "quote": "w/o UR removes the MLLM refinement stage, leading to consistent performance degradation across both datasets",
+   "claim": "Removing the MLLM refinement stage degrades performance on both datasets.",
+   "kind": "true"
+  },
+  {
+   "id": "n13",
+   "paper": "paper_003",
+   "quote": "w/o UR removes the MLLM refinement stage, leading to consistent performance degradation across both datasets",
+   "claim": "Removing the MLLM refinement stage improves performance on both datasets.",
+   "kind": "reversal"
+  },
+  {
+   "id": "n14",
+   "paper": "paper_003",
+   "quote": "w/o UR removes the MLLM refinement stage, leading to consistent performance degradation across both datasets",
+   "claim": "Removing the MLLM refinement stage degrades performance only on the CCKS-GMNER dataset.",
+   "kind": "scope"
+  },
+  {
+   "id": "n15",
+   "paper": "paper_003",
+   "quote": "In this work, β is set to 0.8",
+   "claim": "The authors evaluate ReFineG on a medical imaging dataset with β set to 0.8.",
+   "kind": "fabrication"
+  }
+ ]
+}

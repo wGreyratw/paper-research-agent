@@ -1,0 +1,28 @@
+# 密钥
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# 论文和运行产物
+data/
+storage/
+outputs/
+# 复核表含论文原文；gold 只保存 chunk ID
+eval/retrieval_gold_review.csv
+eval/answer_gold_review.csv
+
+# 系统和编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

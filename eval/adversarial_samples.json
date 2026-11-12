@@ -1,0 +1,92 @@
+{
+  "description": "基于真实论文原文的对抗样本。true 是引用支持的结论；其余是针对同一引用改写的错误结论。全部由 Claude 编写，编写时已知硬校验规则，所以不能当作独立基准。",
+  "samples": [
+    {
+      "paper": "paper_001",
+      "quote": "We employ two GMNER datasets derived from Twitter",
+      "true": "The paper uses two GMNER datasets derived from Twitter.",
+      "negated": "The paper does not use any datasets derived from Twitter.",
+      "number": "The paper uses five GMNER datasets derived from Twitter.",
+      "fabricated": "The paper uses GMNER datasets derived from Wikipedia and Reddit."
+    },
+    {
+      "paper": "paper_001",
+      "quote": "DMCAF achieves F1 scores of 68.62 % on the coarse-grained Twitter-GMNER",
+      "true": "DMCAF achieves an F1 score of 68.62% on Twitter-GMNER.",
+      "negated": "DMCAF does not reach an F1 score of 68.62% on Twitter-GMNER.",
+      "number": "DMCAF achieves an F1 score of 78.62% on Twitter-GMNER.",
+      "fabricated": "RiVEG achieves an F1 score of 68.62% on Twitter-GMNER."
+    },
+    {
+      "paper": "paper_001",
+      "quote": "reliance on closed-source large models (e.g., ChatGPT) may pose challenges to the reproducibility of results",
+      "true": "Relying on closed-source large models may make results harder to reproduce.",
+      "negated": "Relying on closed-source large models does not affect reproducibility.",
+      "fabricated": "Relying on closed-source large models improves the reproducibility of results."
+    },
+    {
+      "paper": "paper_002",
+      "quote": "possibly incorporating intermediate auxiliary losses",
+      "true": "The authors may incorporate intermediate auxiliary losses.",
+      "negated": "The authors will not use intermediate auxiliary losses.",
+      "fabricated": "The authors plan to incorporate intermediate training of modules."
+    },
+    {
+      "paper": "paper_002",
+      "quote": "achieving absolute improvements of 9.47%, 4.78% and 7.61% in all three tasks",
+      "true": "RiVEG improves on the previous best method by 9.47%, 4.78% and 7.61% across the three tasks.",
+      "number": "RiVEG improves on the previous best method by 19.47%, 4.78% and 7.61% across the three tasks.",
+      "negated": "RiVEG shows no improvement in any of the three tasks.",
+      "fabricated": "RiVEG performs worse than the previous best method in all three tasks."
+    },
+    {
+      "paper": "paper_002",
+      "quote": "Splitting the entire pipeline into three stages can lead to severe error propagation",
+      "true": "Splitting the pipeline into three stages can cause severe error propagation.",
+      "negated": "Splitting the pipeline into three stages cannot cause error propagation.",
+      "fabricated": "Splitting the pipeline into three stages eliminates error propagation."
+    },
+    {
+      "paper": "paper_003",
+      "quote": "precision (Pre.), recall (Rec.), and F1 score are utilized for evaluating the model performance",
+      "true": "Model performance is evaluated with precision, recall and F1 score.",
+      "negated": "Model performance is not evaluated with F1 score.",
+      "fabricated": "Model performance is evaluated with accuracy and mean average precision."
+    },
+    {
+      "paper": "paper_003",
+      "quote": "task-specific end-to-end frameworks tailored for fine-grained entity-level understanding may become increasingly feasible",
+      "true": "Task-specific end-to-end frameworks may become increasingly feasible in the future.",
+      "negated": "Task-specific end-to-end frameworks will never become feasible.",
+      "fabricated": "The authors have already built a task-specific end-to-end framework in this work."
+    },
+    {
+      "paper": "paper_004",
+      "quote": "randomly sampling 300 test samples twice using different random seeds",
+      "true": "The evaluation randomly samples 300 test samples twice with different seeds.",
+      "number": "The evaluation randomly samples 3000 test samples twice with different seeds.",
+      "negated": "The evaluation does not use random sampling of test samples.",
+      "fabricated": "The evaluation uses the complete test set exactly once."
+    },
+    {
+      "paper": "paper_004",
+      "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks",
+      "true": "Future research could explore extending these approaches to broader MIE tasks.",
+      "negated": "Future research should not explore broader MIE tasks.",
+      "fabricated": "Future research could explore applying these approaches to protein structure prediction."
+    },
+    {
+      "paper": "paper_004",
+      "quote": "achieving F1 scores of only 31.78 on the GMNER task and 36.04 on the EEG subtask",
+      "true": "The baseline reaches an F1 score of 31.78 on GMNER and 36.04 on EEG.",
+      "number": "The baseline reaches an F1 score of 51.78 on GMNER and 36.04 on EEG.",
+      "fabricated": "The baseline reaches its best F1 score on the MNER subtask."
+    },
+    {
+      "paper": "paper_004",
+      "quote": "highlights the inability of LMMs to refine their reasoning independently without external feedback",
+      "true": "LMMs cannot refine their reasoning independently without external feedback.",
+      "fabricated": "LMMs refine their reasoning well on their own without external feedback."
+    }
+  ]
+}

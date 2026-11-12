@@ -1,0 +1,38 @@
+{
+  "prelabeled_by": "Claude",
+  "criterion": "chunk 直接包含能回答该问题的信息才算相关；只提到关键词、只描述其他方法或只有图注的不算。",
+  "manual_additions": {
+    "paper_001.datasets": ["paper_001_c0103"],
+    "paper_003.main_results": ["paper_003_c0098"],
+    "paper_004.datasets": ["paper_004_c0062"]
+  },
+  "relevant": {
+    "paper_001.datasets": ["paper_001_c0066", "paper_001_c0070", "paper_001_c0103"],
+    "paper_001.metrics": ["paper_001_c0067"],
+    "paper_001.llm_usage": ["paper_001_c0002", "paper_001_c0029", "paper_001_c0050"],
+    "paper_001.main_results": ["paper_001_c0014", "paper_001_c0075", "paper_001_c0076", "paper_001_c0077", "paper_001_c0079", "paper_001_c0111", "paper_001_c0122"],
+    "paper_001.limitations": ["paper_001_c0098", "paper_001_c0100", "paper_001_c0101", "paper_001_c0112"],
+    "paper_001.future_work": ["paper_001_c0109", "paper_001_c0112"],
+
+    "paper_002.datasets": ["paper_002_c0054", "paper_002_c0097", "paper_002_c0098", "paper_002_c0099", "paper_002_c0100", "paper_002_c0101"],
+    "paper_002.metrics": ["paper_002_c0112", "paper_002_c0115", "paper_002_c0116"],
+    "paper_002.llm_usage": ["paper_002_c0002", "paper_002_c0016", "paper_002_c0017", "paper_002_c0027", "paper_002_c0031", "paper_002_c0057"],
+    "paper_002.main_results": ["paper_002_c0039", "paper_002_c0042", "paper_002_c0119", "paper_002_c0122"],
+    "paper_002.limitations": ["paper_002_c0059", "paper_002_c0060"],
+    "paper_002.future_work": ["paper_002_c0045", "paper_002_c0060"],
+
+    "paper_003.datasets": ["paper_003_c0082", "paper_003_c0085"],
+    "paper_003.metrics": ["paper_003_c0049", "paper_003_c0089"],
+    "paper_003.llm_usage": ["paper_003_c0002", "paper_003_c0011"],
+    "paper_003.main_results": ["paper_003_c0020", "paper_003_c0098", "paper_003_c0099", "paper_003_c0105", "paper_003_c0108"],
+    "paper_003.limitations": ["paper_003_c0136", "paper_003_c0139", "paper_003_c0141"],
+    "paper_003.future_work": ["paper_003_c0139", "paper_003_c0140", "paper_003_c0141", "paper_003_c0143"],
+
+    "paper_004.datasets": ["paper_004_c0062", "paper_004_c0063", "paper_004_c0067"],
+    "paper_004.metrics": ["paper_004_c0064", "paper_004_c0065"],
+    "paper_004.llm_usage": ["paper_004_c0012", "paper_004_c0020", "paper_004_c0029"],
+    "paper_004.main_results": ["paper_004_c0074", "paper_004_c0075", "paper_004_c0078", "paper_004_c0080"],
+    "paper_004.limitations": ["paper_004_c0107", "paper_004_c0120"],
+    "paper_004.future_work": ["paper_004_c0120"]
+  }
+}

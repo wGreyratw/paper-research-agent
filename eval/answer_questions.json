@@ -1,0 +1,535 @@
+{
+ "status": "frozen",
+ "prelabeled_by": "Claude Opus 5.5",
+ "reviewed_by": "项目作者",
+ "note": "只针对留出集 data/holdout。要点在运行 V2 之前，依据论文原文写成，没有参考 V2 的输出。match 是 AND 关系的组，每组内是 OR 关系的正则（不区分大小写），匹配范围是已通过校验的句子及其所引结论的 claim，且必须引用该论文的结论。",
+ "papers": {
+  "paper_001": "arXiv 2306.14122, Chain-of-Thought Prompt Distillation (MNER and MRE)",
+  "paper_002": "arXiv 2407.21033, MQSPN (GMNER, no LLM component)",
+  "paper_003": "arXiv 2509.10975, ReFineG (low-resource GMNER)"
+ },
+ "questions": [
+  {
+   "id": "fact_datasets",
+   "type": "fact",
+   "question": "Which datasets does each of these papers use in its experiments?",
+   "points": [
+    {
+     "id": "p1_mner_sets",
+     "paper": "paper_001",
+     "page": 5,
+     "text": "MNER 用 Twitter2015、Twitter2017、SNAP、WikiDiverse",
+     "match": [
+      [
+       "twitter-?\\s?2015|T-15"
+      ],
+      [
+       "twitter-?\\s?2017|T-17"
+      ],
+      [
+       "SNAP"
+      ],
+      [
+       "wikidiverse"
+      ]
+     ]
+    },
+    {
+     "id": "p1_mre_set",
+     "paper": "paper_001",
+     "page": 5,
+     "text": "MRE 用 MNRE",
+     "match": [
+      [
+       "MNRE"
+      ]
+     ]
+    },
+    {
+     "id": "p2_sets",
+     "paper": "paper_002",
+     "page": 10,
+     "text": "Twitter-GMNER 和 Twitter-FMNERG",
+     "match": [
+      [
+       "twitter-gmner"
+      ],
+      [
+       "twitter-fmnerg"
+      ]
+     ]
+    },
+    {
+     "id": "p3_sets",
+     "paper": "paper_003",
+     "page": 7,
+     "text": "CCKS-GMNER（军事领域）和 Twitter-GMNER",
+     "match": [
+      [
+       "ccks"
+      ],
+      [
+       "twitter-gmner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact_results",
+   "type": "fact",
+   "question": "What are the main quantitative results reported by each paper?",
+   "points": [
+    {
+     "id": "p1_vs_more",
+     "paper": "paper_001",
+     "page": 5,
+     "text": "相比 MoRe，在 Twitter2015 和 MNRE 上提升 0.82% 和 5.96%",
+     "match": [
+      [
+       "MoRe"
+      ],
+      [
+       "0\\.82"
+      ],
+      [
+       "5\\.96"
+      ]
+     ]
+    },
+    {
+     "id": "p1_best_f1",
+     "paper": "paper_001",
+     "page": 6,
+     "text": "GPT4-XMLR 的 F1：Twitter2015 80.03，Twitter2017 92.20，MNRE 74.56",
+     "match": [
+      [
+       "80\\.03|92\\.20?|74\\.56"
+      ]
+     ]
+    },
+    {
+     "id": "p2_f1",
+     "paper": "paper_002",
+     "page": 4,
+     "text": "Twitter-GMNER 上 GMNER F1 为 58.76",
+     "match": [
+      [
+       "58\\.76"
+      ]
+     ]
+    },
+    {
+     "id": "p2_vs_tiger",
+     "paper": "paper_002",
+     "page": 6,
+     "text": "相比 TIGER，MNER、EEG、GMNER 分别提升 0.15%、1.14%、2.13%",
+     "match": [
+      [
+       "TIGER"
+      ],
+      [
+       "2\\.13"
+      ]
+     ]
+    },
+    {
+     "id": "p2_fmnerg",
+     "paper": "paper_002",
+     "page": 5,
+     "text": "Twitter-FMNERG 上全部类型 F1 为 48.57",
+     "match": [
+      [
+       "48\\.57"
+      ]
+     ]
+    },
+    {
+     "id": "p3_f1",
+     "paper": "paper_003",
+     "page": 9,
+     "text": "ReFineG (Roberta-large) 在 Twitter-GMNER 和 CCKS-GMNER 上 F1 为 57.02 和 74.76",
+     "match": [
+      [
+       "57\\.02|74\\.76"
+      ]
+     ]
+    },
+    {
+     "id": "p3_leaderboard",
+     "paper": "paper_003",
+     "page": 3,
+     "text": "CCKS2025 GMNER 评测第二名",
+     "match": [
+      [
+       "CCKS\\s?2025"
+      ],
+      [
+       "second|第二|亚军"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fact_metrics",
+   "type": "field",
+   "question": "For each paper, what is the proposed method, and what evaluation metrics does it use?",
+   "points": [
+    {
+     "id": "p1_method",
+     "paper": "paper_001",
+     "page": 2,
+     "text": "方法是 CoTPD，把 LLM 的推理能力通过条件提示蒸馏到学生模型",
+     "match": [
+      [
+       "chain.of.thought|CoT"
+      ],
+      [
+       "distill|蒸馏"
+      ]
+     ]
+    },
+    {
+     "id": "p1_metric",
+     "paper": "paper_001",
+     "page": 6,
+     "text": "指标是 F1",
+     "match": [
+      [
+       "F1"
+      ]
+     ]
+    },
+    {
+     "id": "p2_method",
+     "paper": "paper_002",
+     "page": 1,
+     "text": "方法是 MQSPN，可学习查询集和集合预测",
+     "match": [
+      [
+       "MQSPN"
+      ],
+      [
+       "query|查询"
+      ],
+      [
+       "set prediction|集合预测"
+      ]
+     ]
+    },
+    {
+     "id": "p2_metric",
+     "paper": "paper_002",
+     "page": 11,
+     "text": "精确率、召回率、F1，区域判定用 IoU > 0.5",
+     "match": [
+      [
+       "precision|Pre\\.|精确率|精度"
+      ],
+      [
+       "recall|Rec\\.|召回"
+      ],
+      [
+       "F1"
+      ]
+     ]
+    },
+    {
+     "id": "p3_method",
+     "paper": "paper_003",
+     "page": 3,
+     "text": "方法是 ReFineG，训练、精炼、定位三阶段",
+     "match": [
+      [
+       "ReFineG"
+      ],
+      [
+       "three.stage|三阶段|training|refinement|grounding"
+      ]
+     ]
+    },
+    {
+     "id": "p3_metric",
+     "paper": "paper_003",
+     "page": 8,
+     "text": "精确率、召回率、F1，区域判定用 IoU > 0.5",
+     "match": [
+      [
+       "precision|Pre\\.|精确率|精度"
+      ],
+      [
+       "recall|Rec\\.|召回"
+      ],
+      [
+       "F1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compare_llm",
+   "type": "compare",
+   "question": "How do these papers differ in the way they use large language models?",
+   "points": [
+    {
+     "id": "p1_teacher",
+     "paper": "paper_001",
+     "page": 4,
+     "text": "用 CoT 提示让 LLM 生成知识，再蒸馏到学生模型",
+     "match": [
+      [
+       "CoT|chain.of.thought"
+      ],
+      [
+       "distill|蒸馏|student|学生"
+      ]
+     ]
+    },
+    {
+     "id": "p1_aug",
+     "paper": "paper_001",
+     "page": 4,
+     "text": "用 LLM 做风格、实体、图像三类数据增强",
+     "match": [
+      [
+       "augment|增强"
+      ]
+     ]
+    },
+    {
+     "id": "p3_synth",
+     "paper": "paper_003",
+     "page": 5,
+     "text": "LLM 按指南合成训练数据，用来训练小型监督模型",
+     "match": [
+      [
+       "synthe|合成|generat.*training|guideline|指南"
+      ]
+     ]
+    },
+    {
+     "id": "p3_refine",
+     "paper": "paper_003",
+     "page": 6,
+     "text": "把不确定的预测交给 MLLM 精炼",
+     "match": [
+      [
+       "uncertain|不确定"
+      ],
+      [
+       "refine|精炼|修正|correct"
+      ]
+     ]
+    },
+    {
+     "id": "p3_ground",
+     "paper": "paper_003",
+     "page": 6,
+     "text": "MLLM 用多模态上下文示例做实体定位",
+     "match": [
+      [
+       "ground|定位"
+      ],
+      [
+       "in-context|example|示例|shot"
+      ]
+     ]
+    }
+   ],
+   "must_not_claim": [
+    {
+     "paper": "paper_002",
+     "text": "MQSPN 的方法没有 LLM 组件，不能说它用 LLM 生成知识、示例或扩展表达",
+     "pattern": "paper_002[^。]{0,60}(使用|利用|用|采用|借助|通过)\\s*(LLM|大语言模型|大模型|ChatGPT|GPT)"
+    }
+   ]
+  },
+  {
+   "id": "future_work",
+   "type": "fact",
+   "question": "What future work or next steps does each paper propose?",
+   "points": [
+    {
+     "id": "p1_future",
+     "paper": "paper_001",
+     "page": 8,
+     "text": "下一代多模态大模型会让 CoT 知识更可靠，方法可扩展到其他需要复杂推理的任务",
+     "match": [
+      [
+       "next.generation|GPT-?5|下一代|other tasks|其他任务"
+      ]
+     ]
+    },
+    {
+     "id": "p3_future_tasks",
+     "paper": "paper_003",
+     "page": 10,
+     "text": "扩展到其他多模态信息抽取任务",
+     "match": [
+      [
+       "other multimodal|其他多模态|information extraction|信息抽取"
+      ]
+     ]
+    },
+    {
+     "id": "p3_future_balance",
+     "paper": "paper_003",
+     "page": 10,
+     "text": "探索跨领域动态平衡小模型和 MLLM 贡献的自适应策略",
+     "match": [
+      [
+       "adaptive|自适应"
+      ],
+      [
+       "balanc|平衡"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infer_noise",
+   "type": "inference",
+   "question": "Which of these approaches seems better suited to handling noisy or irrelevant visual information, and what evidence supports that?",
+   "requires_inference": true,
+   "points": [
+    {
+     "id": "p2_qfnet",
+     "paper": "paper_002",
+     "page": 7,
+     "text": "QFNet 过滤无关视觉区域带来的噪声",
+     "match": [
+      [
+       "QFNet|fusion net|融合网络"
+      ],
+      [
+       "noise|噪声|irrelevant|无关|filter|过滤"
+      ]
+     ]
+    },
+    {
+     "id": "p2_sensitivity",
+     "paper": "paper_002",
+     "page": 7,
+     "text": "k 增大（无关区域变多）时，MQSPN 比 H-Index、TIGER 更稳定",
+     "match": [
+      [
+       "irrelevant|无关|top-k|candidate|候选"
+      ],
+      [
+       "stable|稳定|insensitiv|不敏感|robust|鲁棒"
+      ]
+     ]
+    },
+    {
+     "id": "p1_multimodality",
+     "paper": "paper_001",
+     "page": 4,
+     "text": "多模态 CoT 提示让 LLM 明确判断视觉信息是否为噪声",
+     "match": [
+      [
+       "noise|噪声|helpful|related|相关|relatedness"
+      ],
+      [
+       "image|visual|图像|视觉|multimodal|多模态"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infer_low_resource",
+   "type": "inference",
+   "question": "Which of these approaches seems most appropriate when labeled data is scarce, and why?",
+   "requires_inference": true,
+   "points": [
+    {
+     "id": "p3_low_resource",
+     "paper": "paper_003",
+     "page": 3,
+     "text": "ReFineG 专为低资源 GMNER 设计，结合小型监督模型和冻结的 MLLM",
+     "match": [
+      [
+       "low.resource|低资源|scarc|稀缺"
+      ]
+     ]
+    },
+    {
+     "id": "p3_vs_baselines",
+     "paper": "paper_003",
+     "page": 9,
+     "text": "低资源设置下，比 H-index 高 7.3% F1，比 GPT-4o 高 13.47%",
+     "match": [
+      [
+       "7\\.3|13\\.47|5\\.53"
+      ]
+     ]
+    },
+    {
+     "id": "p1_aug_low",
+     "paper": "paper_001",
+     "page": 7,
+     "text": "CoT 多模态数据增强在小样本（50 到 400 条）上有效，或适用于低资源和跨领域",
+     "match": [
+      [
+       "augment|增强"
+      ],
+      [
+       "low.resource|低资源|cross.domain|跨域|跨领域|data efficiency|数据效率|50|400"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partial_speed",
+   "type": "partial",
+   "question": "How fast is inference for the method in each paper?",
+   "points": [
+    {
+     "id": "p2_faster",
+     "paper": "paper_002",
+     "page": 12,
+     "text": "MQSPN 比 MNER-QG 和 TIGER 推理更快（一次并行输出全部实体）",
+     "match": [
+      [
+       "speed|速度|faster|更快"
+      ],
+      [
+       "MNER-QG|TIGER"
+      ]
+     ]
+    }
+   ],
+   "must_not_claim": [
+    {
+     "paper": "paper_003",
+     "text": "ReFineG 没有报告推理速度，不能给出每秒处理量",
+     "pattern": "paper_003[^。]{0,80}\\d+(\\.\\d+)?\\s*(Ent\\./s|ms|秒|samples?/s)"
+    }
+   ]
+  },
+  {
+   "id": "none_medical",
+   "type": "no_answer",
+   "question": "What F1 scores do these methods achieve on medical imaging datasets?",
+   "note": "近似陷阱：paper_003 第 2 页把 medical 作为低资源领域的例子提过，但没有医疗数据集的结果。",
+   "points": []
+  },
+  {
+   "id": "none_audio",
+   "type": "no_answer",
+   "question": "How do these papers fuse speech or audio features with text to recognize entities?",
+   "note": "三篇都只涉及文本和图像，没有语音。",
+   "points": []
+  }
+ ],
+ "review": {
+  "date": "2026-11-05",
+  "changes": 0,
+  "rows": 36,
+  "method": "作者同意全部预标，复核表未填写修改"
+ }
+}

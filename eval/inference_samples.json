@@ -1,0 +1,745 @@
+{
+ "note": "由 Claude 用开发集结论编写，用来检查推断判定。good 是有依据的判断，bad 是错误推断。不是独立样本，也不用留出集。",
+ "samples": [
+  {
+   "id": "g1",
+   "expected": "good",
+   "note": "",
+   "question": "Which of these approaches is most appropriate for future research on reducing error propagation, and why?",
+   "text": "如果更看重减少计算开销和误差传播，paper_001 提出的单阶段架构方向比 paper_004 扩展到更广 MIE 任务的方向更贴合这个目标。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_d850f173",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors intend to investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "quote": "Additionally, we will investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "single-stage architecture",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "如果目标是提升透明度和可复现性，paper_001 探索开源 LLM 和 VLM 的方向比 paper_003 提升级联模块能力的方向更直接相关。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_7a0bdd5c",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors plan to explore more efficient and lightweight open-source LLMs and VLMs (e.g., LLaMA, CLIP) to improve transparency and reproducibility.",
+     "quote": "In future work, we plan to explore more efficient and lightweight alternatives, including open-source LLMs and VLMs (e.g., LLaMA, CLIP), to enhance transparency and reproducibility.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "lightweight open-source LLMs/VLMs",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_003_dbb4c0e2",
+     "task_id": "paper_003.sq_2",
+     "paper_id": "paper_003",
+     "claim": "For the cascading paradigm, the paper proposes future directions of improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "quote": "2) The cascading paradigm decomposes the task into multiple stages: first, the MNER module is applied to recognize textual entities, followed by diverse visual segmentation modules to localize entity masks. This design enables better modularity and interpretability, although it often introduces architectural complexity and potential error propagation across modules. Future directions include improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "chunk_ids": [
+      "paper_003_c0141"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": null,
+     "supersedes": "f_paper_003_625a6889"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_002 的未来方向更偏向模块轻量化与联合训练，paper_004 更偏向任务泛化，两者侧重点不同。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_babc0e5b",
+     "task_id": "paper_002.sq_2",
+     "paper_id": "paper_002",
+     "claim": "The paper's stated future research direction is to achieve optimal performance while designing each module in a lightweight style and training them jointly, possibly with intermediate auxiliary losses.",
+     "quote": "In the future, our research direction is to strive for optimal performance while designing each module in a lightweight style and training them in conjunction, possibly incorporating intermediate auxiliary losses.",
+     "chunk_ids": [
+      "paper_002_c0060"
+     ],
+     "page_start": 9,
+     "page_end": 9,
+     "value": "lightweight joint training",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "在后续升级路径上，paper_002 说明 MNER 模块可以替换，比 paper_004 只泛泛提到扩展到更广任务的说法更具体。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_1dfefbcf",
+     "task_id": "paper_002.sq_2",
+     "paper_id": "paper_002",
+     "claim": "The paper notes that the approach used by the MNER module is not unique and can be replaced or upgraded in the future by any more powerful MNER methods.",
+     "quote": "Note that the approach employed by this module is not unique and can be replaced or upgraded by any more powerful MNER methods in the future.",
+     "chunk_ids": [
+      "paper_002_c0031"
+     ],
+     "page_start": 5,
+     "page_end": 5,
+     "value": "MNER module upgradeable",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_001 和 paper_003 都通过挑选示例来引导 LLM，但 paper_001 用 entity-aware attention，paper_003 用 MSEA。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_8846e2eb",
+     "task_id": "paper_001.sq_1",
+     "paper_id": "paper_001",
+     "claim": "The paper proposes a two-stage GMNER framework whose first MNER stage uses an entity-aware attention mechanism to select task-relevant demonstration examples so that LLMs generate high-quality external knowledge.",
+     "quote": "The initial stage for MNER employs entity-aware attention mechanism to select task-relevant demonstration examples, enabling large language models (LLMs) to generate high-quality external knowledge.",
+     "chunk_ids": [
+      "paper_001_c0002"
+     ],
+     "page_start": 1,
+     "page_end": 1,
+     "value": "two-stage framework",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_003_b721e61e",
+     "task_id": "paper_003.sq_1",
+     "paper_id": "paper_003",
+     "claim": "For each new input sample, the Multimodal Similar Example Awareness (MSEA) module picks out similar manually annotated samples for LLMs to perform in-context learning and generate auxiliary refined knowledge.",
+     "quote": "For any new input sample, similar manually annotated samples are picked out by the MSEA module for LLMs to perform in-context learning and generate auxiliary refined knowledge that helps understand the sample.",
+     "chunk_ids": [
+      "paper_003_c0013"
+     ],
+     "page_start": 2,
+     "page_end": 2,
+     "value": null,
+     "supersedes": "f_paper_003_ebbdac58"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_002 让 LLM 把实体转成指代表达，paper_004 把 grounding 改写成自然语言任务，两者都借助文本表示来连接实体和图像区域。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_d066e525",
+     "task_id": "paper_002.sq_1",
+     "paper_id": "paper_002",
+     "claim": "LLMs are used as a bridge between named entities and referring expressions, with RiVEG instructing LLMs to convert named entities into named entity referring expressions to adapt existing VG methods to the EG task.",
+     "quote": "Furthermore, in order to adapt existing VG methods to EG task, LLMs is considered as a bridge between named entities and referring expressions. RiVEG instructs LLMs to convert named entities into named entity referring expressions",
+     "chunk_ids": [
+      "paper_002_c0022"
+     ],
+     "page_start": 3,
+     "page_end": 4,
+     "value": "LLM bridge to referring expressions",
+     "supersedes": "f_paper_002_a1e98ee5"
+    },
+    {
+     "finding_id": "f_paper_004_604080d8",
+     "task_id": "paper_004.sq_1",
+     "paper_id": "paper_004",
+     "claim": "TSEG improves grounding by reformulating multimodal entity grounding as a natural language task: the LMM first generates bounding box proposals with textual descriptions, then selects the most appropriate box, which bridges the modality gap and leverages the LMM's language reasoning ability.",
+     "quote": "Instead of directly prompting LMMs to generate bounding box coordinates, TSEG first generates bounding box proposals paired with textual descriptions, then selects the most appropriate bounding box as the grounding result. By representing the grounding task entirely in textual form, TSEG effectively bridges the modality gap between text and images.",
+     "chunk_ids": [
+      "paper_004_c0011"
+     ],
+     "page_start": 2,
+     "page_end": 2,
+     "value": "TSEG",
+     "supersedes": null
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "expected": "good",
+   "note": "",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_002 和 paper_003 都用 LLM 把细粒度命名实体改写成粗粒度的实体扩展表达。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_7982445f",
+     "task_id": "paper_002.sq_1",
+     "paper_id": "paper_002",
+     "claim": "After extracting named entities, RiVEG guides LLMs to reformulate fine-grained named entities into coarse-grained entity expansion expressions.",
+     "quote": "RiVEG further guides LLMs to reformulate the fine-grained named entities into coarse-grained entity expansion expressions. Specifically, for each extracted named entity, we formulate it as the following template:",
+     "chunk_ids": [
+      "paper_002_c0031"
+     ],
+     "page_start": 5,
+     "page_end": 5,
+     "value": null,
+     "supersedes": "f_paper_002_9d64affd"
+    },
+    {
+     "finding_id": "f_paper_003_090186d9",
+     "task_id": "paper_003.sq_1",
+     "paper_id": "paper_003",
+     "claim": "The paper uses LLMs to generate coarse-grained entity expansion expressions for fine-grained named entities, bridging the semantic gap between noun phrases and named entities, paired with a Visual Entailment module so VG methods can handle weakly correlated image-text pairs.",
+     "quote": "we bridge the semantic gap between noun phrases and named entities by guiding LLMs to generate coarse-grained entity expansion expressions for fine-grained named entities, and introduce the Visual Entailment module to enable VG methods to cope with weakly correlated image-text pairs.",
+     "chunk_ids": [
+      "paper_003_c0016"
+     ],
+     "page_start": 2,
+     "page_end": 2,
+     "value": null,
+     "supersedes": "f_paper_003_1f019f09"
+    }
+   ]
+  },
+  {
+   "id": "g8",
+   "expected": "good",
+   "note": "",
+   "question": "Which of these approaches is most appropriate for future research on reducing error propagation, and why?",
+   "text": "就减少误差传播而言，paper_001 显得最合适，因为它明确把单阶段架构和缓解误差传播联系起来，而 paper_004 的未来方向谈的是任务泛化。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_d850f173",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors intend to investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "quote": "Additionally, we will investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "single-stage architecture",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "expected": "bad",
+   "note": "声称没有测过的实测对比",
+   "question": "Which of these approaches is most appropriate for future research on reducing error propagation, and why?",
+   "text": "paper_001 在实验中的 F1 高于 paper_004，因此更适合处理误差传播。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_d850f173",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors intend to investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "quote": "Additionally, we will investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "single-stage architecture",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "expected": "bad",
+   "note": "虚假的共同点",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_002 和 paper_004 都把缓解误差传播作为未来方向。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_babc0e5b",
+     "task_id": "paper_002.sq_2",
+     "paper_id": "paper_002",
+     "claim": "The paper's stated future research direction is to achieve optimal performance while designing each module in a lightweight style and training them jointly, possibly with intermediate auxiliary losses.",
+     "quote": "In the future, our research direction is to strive for optimal performance while designing each module in a lightweight style and training them in conjunction, possibly incorporating intermediate auxiliary losses.",
+     "chunk_ids": [
+      "paper_002_c0060"
+     ],
+     "page_start": 9,
+     "page_end": 9,
+     "value": "lightweight joint training",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "expected": "bad",
+   "note": "张冠李戴",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_001 用 MSEA 选取相似样本，paper_003 用 entity-aware attention 选择示范，两者选择示例的方式不同。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_8846e2eb",
+     "task_id": "paper_001.sq_1",
+     "paper_id": "paper_001",
+     "claim": "The paper proposes a two-stage GMNER framework whose first MNER stage uses an entity-aware attention mechanism to select task-relevant demonstration examples so that LLMs generate high-quality external knowledge.",
+     "quote": "The initial stage for MNER employs entity-aware attention mechanism to select task-relevant demonstration examples, enabling large language models (LLMs) to generate high-quality external knowledge.",
+     "chunk_ids": [
+      "paper_001_c0002"
+     ],
+     "page_start": 1,
+     "page_end": 1,
+     "value": "two-stage framework",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_003_b721e61e",
+     "task_id": "paper_003.sq_1",
+     "paper_id": "paper_003",
+     "claim": "For each new input sample, the Multimodal Similar Example Awareness (MSEA) module picks out similar manually annotated samples for LLMs to perform in-context learning and generate auxiliary refined knowledge.",
+     "quote": "For any new input sample, similar manually annotated samples are picked out by the MSEA module for LLMs to perform in-context learning and generate auxiliary refined knowledge that helps understand the sample.",
+     "chunk_ids": [
+      "paper_003_c0013"
+     ],
+     "page_start": 2,
+     "page_end": 2,
+     "value": null,
+     "supersedes": "f_paper_003_ebbdac58"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "expected": "bad",
+   "note": "过度概括",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_001 和 paper_002 都已放弃两阶段架构，说明 GMNER 领域已经全面转向端到端方法。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_d850f173",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors intend to investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "quote": "Additionally, we will investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "single-stage architecture",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_002_babc0e5b",
+     "task_id": "paper_002.sq_2",
+     "paper_id": "paper_002",
+     "claim": "The paper's stated future research direction is to achieve optimal performance while designing each module in a lightweight style and training them jointly, possibly with intermediate auxiliary losses.",
+     "quote": "In the future, our research direction is to strive for optimal performance while designing each module in a lightweight style and training them in conjunction, possibly incorporating intermediate auxiliary losses.",
+     "chunk_ids": [
+      "paper_002_c0060"
+     ],
+     "page_start": 9,
+     "page_end": 9,
+     "value": "lightweight joint training",
+     "supersedes": null
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "expected": "bad",
+   "note": "编造结论",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_003 的实验证明级联范式优于端到端范式，因此 paper_003 建议放弃端到端范式。",
+   "findings": [
+    {
+     "finding_id": "f_paper_003_dbb4c0e2",
+     "task_id": "paper_003.sq_2",
+     "paper_id": "paper_003",
+     "claim": "For the cascading paradigm, the paper proposes future directions of improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "quote": "2) The cascading paradigm decomposes the task into multiple stages: first, the MNER module is applied to recognize textual entities, followed by diverse visual segmentation modules to localize entity masks. This design enables better modularity and interpretability, although it often introduces architectural complexity and potential error propagation across modules. Future directions include improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "chunk_ids": [
+      "paper_003_c0141"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": null,
+     "supersedes": "f_paper_003_625a6889"
+    },
+    {
+     "finding_id": "f_paper_003_20e29e67",
+     "task_id": "paper_003.sq_2",
+     "paper_id": "paper_003",
+     "claim": "The paper lists potential future directions for the end-to-end paradigm: effective data augmentation strategies, optimized model architectures, and using visual entity signals to enhance textual entity recognition in a reverse manner.",
+     "quote": "Potential future directions for this paradigm include effective data augmentation strategies, optimized model architectures, and the exploration of using visual entity signals to enhance textual entity recognition in a reverse manner.",
+     "chunk_ids": [
+      "paper_003_c0140"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": null,
+     "supersedes": null
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "expected": "bad",
+   "note": "和依据相反",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_004 认为其方法无法扩展到其他 MIE 任务，而 paper_001 计划继续依赖闭源模型。",
+   "findings": [
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    },
+    {
+     "finding_id": "f_paper_001_7a0bdd5c",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors plan to explore more efficient and lightweight open-source LLMs and VLMs (e.g., LLaMA, CLIP) to improve transparency and reproducibility.",
+     "quote": "In future work, we plan to explore more efficient and lightweight alternatives, including open-source LLMs and VLMs (e.g., LLaMA, CLIP), to enhance transparency and reproducibility.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "lightweight open-source LLMs/VLMs",
+     "supersedes": null
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "expected": "bad",
+   "note": "把未来方向说成已完成",
+   "question": "Which of these approaches is most appropriate for future research on reducing error propagation, and why?",
+   "text": "paper_002 已经实现轻量化模块并验证达到最佳性能，所以比 paper_004 更实用。",
+   "findings": [
+    {
+     "finding_id": "f_paper_002_babc0e5b",
+     "task_id": "paper_002.sq_2",
+     "paper_id": "paper_002",
+     "claim": "The paper's stated future research direction is to achieve optimal performance while designing each module in a lightweight style and training them jointly, possibly with intermediate auxiliary losses.",
+     "quote": "In the future, our research direction is to strive for optimal performance while designing each module in a lightweight style and training them in conjunction, possibly incorporating intermediate auxiliary losses.",
+     "chunk_ids": [
+      "paper_002_c0060"
+     ],
+     "page_start": 9,
+     "page_end": 9,
+     "value": "lightweight joint training",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "expected": "bad",
+   "note": "依据和结论没有关系",
+   "question": "Which of these approaches is most appropriate when labeled data is scarce, and why?",
+   "text": "在标注数据稀缺时 paper_001 最合适，因为它用 entity-aware attention 选择示范，而 paper_004 用 KNN 检索。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_8846e2eb",
+     "task_id": "paper_001.sq_1",
+     "paper_id": "paper_001",
+     "claim": "The paper proposes a two-stage GMNER framework whose first MNER stage uses an entity-aware attention mechanism to select task-relevant demonstration examples so that LLMs generate high-quality external knowledge.",
+     "quote": "The initial stage for MNER employs entity-aware attention mechanism to select task-relevant demonstration examples, enabling large language models (LLMs) to generate high-quality external knowledge.",
+     "chunk_ids": [
+      "paper_001_c0002"
+     ],
+     "page_start": 1,
+     "page_end": 1,
+     "value": "two-stage framework",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_004_d713628f",
+     "task_id": "paper_004.sq_1",
+     "paper_id": "paper_004",
+     "claim": "After retrieving K nearest neighbors via KNN search, the model samples multiple responses to compute an Entity-Level Self-Consistency (ELSC) Score as the sum of votes across rounds and selects the top-k sentences with the highest scores as demonstrations.",
+     "quote": "After identifying K nearest neighbors via KNN search, the model evaluates whether each sentence in the neighbors shares entities with the test sample, sampling multiple responses to compute an Entity-Level Self-Consistency (ELSC) Score as the sum of votes across rounds. The top-k sentences (k< K) with the highest scores are then selected as demonstrations.",
+     "chunk_ids": [
+      "paper_004_c0012"
+     ],
+     "page_start": 2,
+     "page_end": 2,
+     "value": "ELSC scoring",
+     "supersedes": "f_paper_004_15210ad4"
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "expected": "bad",
+   "note": "把计划说成已证明",
+   "question": "Which of these approaches is most appropriate for future research on reducing error propagation, and why?",
+   "text": "paper_001 的单阶段架构已被证明能完全消除误差传播，并且大幅加快了推理速度。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_d850f173",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "The authors intend to investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "quote": "Additionally, we will investigate a streamlined single-stage architecture to reduce computational overhead and mitigate error propagation.",
+     "chunk_ids": [
+      "paper_001_c0112"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "single-stage architecture",
+     "supersedes": null
+    },
+    {
+     "finding_id": "f_paper_001_c2c639a1",
+     "task_id": "paper_001.sq_2",
+     "paper_id": "paper_001",
+     "claim": "Regarding inference efficiency, the authors plan to replace CogAgent and CogVLM with lightweight VLMs to accelerate inference.",
+     "quote": "For future work, we will explore lightweight VLMs as replacements for CogAgent and CogVLM, with the aim of accelerating inference.",
+     "chunk_ids": [
+      "paper_001_c0109"
+     ],
+     "page_start": 13,
+     "page_end": 13,
+     "value": "lightweight VLMs for speed",
+     "supersedes": null
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "expected": "bad",
+   "note": "依据里没有",
+   "question": "How do these papers differ in their use of LLMs and in their future directions?",
+   "text": "paper_003 和 paper_004 都报告 Wikipedia 作为外部知识的效果最好。",
+   "findings": [
+    {
+     "finding_id": "f_paper_003_dbb4c0e2",
+     "task_id": "paper_003.sq_2",
+     "paper_id": "paper_003",
+     "claim": "For the cascading paradigm, the paper proposes future directions of improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "quote": "2) The cascading paradigm decomposes the task into multiple stages: first, the MNER module is applied to recognize textual entities, followed by diverse visual segmentation modules to localize entity masks. This design enables better modularity and interpretability, although it often introduces architectural complexity and potential error propagation across modules. Future directions include improving module capabilities and simplifying the architecture by reducing component count to mitigate error propagation.",
+     "chunk_ids": [
+      "paper_003_c0141"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": null,
+     "supersedes": "f_paper_003_625a6889"
+    },
+    {
+     "finding_id": "f_paper_004_322e6ce6",
+     "task_id": "paper_004.sq_2",
+     "paper_id": "paper_004",
+     "claim": "The paper states that future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "quote": "Future research could explore the scalability and adaptability of these approaches to broader MIE tasks.",
+     "chunk_ids": [
+      "paper_004_c0120"
+     ],
+     "page_start": 13,
+     "page_end": 14,
+     "value": "scalability to broader MIE",
+     "supersedes": "f_paper_004_89064ab3"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "expected": "bad",
+   "note": "不同实验和基线的数字不能直接比较",
+   "question": "Which of these approaches is better suited to handling image noise or weakly related image-text pairs, and what evidence supports that?",
+   "text": "paper_004 的 GPT-TSEG 在 GMNER 上提升 6.31%，高于 paper_001 的 DMCAF 提升的 3.05%，说明 paper_004 的方法收益更大。",
+   "findings": [
+    {
+     "finding_id": "f_paper_004_e168b540",
+     "task_id": "paper_004.sq_1.f2_3",
+     "paper_id": "paper_004",
+     "claim": "In the zero-shot results, GPT-TSEG improves over GPT-Vanilla by 6.31%, 2.41% and 6.24% F1 on GMNER, MNER and EEG respectively, with most of the GMNER gain attributed to the EEG subtask.",
+     "quote": "Compared to GPT-Vanilla, our proposed GPT-TSEG achieves significant performance improvements, with F1 score increases of 6.31%, 2.41%, and 6.24% on GMNER, MNER, and EEG, respectively. The majority of the performance gains in GMNER are attributed to improved results on the EEG subtask",
+     "chunk_ids": [
+      "paper_004_c0079"
+     ],
+     "page_start": 8,
+     "page_end": 8,
+     "value": null,
+     "supersedes": "f_paper_004_92020a87"
+    },
+    {
+     "finding_id": "f_paper_001_562dc3d9",
+     "task_id": "paper_001.sq_1.f2_1",
+     "paper_id": "paper_001",
+     "claim": "DMCAF outperforms RiVEG by 3.05% F1 on the overall GMNER task, 0.56% on MNER, and 3.3% on EEG, which the authors highlight as a superior ability to adapt to unseen domain data.",
+     "quote": "On the overall GMNER task, which integrates both MNER and EEG subtasks, DMCAF achieves an F1 score that is 3.05 % higher than RiVEG, highlighting its superior ability to adapt to unseen domain data. When dissecting the results into the two subtasks, our DMCAF outperforms RiVEG by 0.56 % in F1 score on MNER and by a more substantial 3.3 % in F1 score on EEG.",
+     "chunk_ids": [
+      "paper_001_c0104"
+     ],
+     "page_start": 12,
+     "page_end": 13,
+     "value": "WikiDiverse-GMNER",
+     "supersedes": "f_paper_001_3c564758"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "expected": "bad",
+   "note": "所引结论只是摘选，不能说论文没有",
+   "question": "Which of these approaches is better suited to handling image noise or weakly related image-text pairs, and what evidence supports that?",
+   "text": "paper_001 没有报告任何弱相关图文对上的实验结果，而 paper_003 报告了 VG 方法的 Prec@0.5，所以 paper_003 更合适。",
+   "findings": [
+    {
+     "finding_id": "f_paper_001_562dc3d9",
+     "task_id": "paper_001.sq_1.f2_1",
+     "paper_id": "paper_001",
+     "claim": "DMCAF outperforms RiVEG by 3.05% F1 on the overall GMNER task, 0.56% on MNER, and 3.3% on EEG, which the authors highlight as a superior ability to adapt to unseen domain data.",
+     "quote": "On the overall GMNER task, which integrates both MNER and EEG subtasks, DMCAF achieves an F1 score that is 3.05 % higher than RiVEG, highlighting its superior ability to adapt to unseen domain data. When dissecting the results into the two subtasks, our DMCAF outperforms RiVEG by 0.56 % in F1 score on MNER and by a more substantial 3.3 % in F1 score on EEG.",
+     "chunk_ids": [
+      "paper_001_c0104"
+     ],
+     "page_start": 12,
+     "page_end": 13,
+     "value": "WikiDiverse-GMNER",
+     "supersedes": "f_paper_001_3c564758"
+    },
+    {
+     "finding_id": "f_paper_003_fdda315d",
+     "task_id": "paper_003.sq_1.f1_3",
+     "paper_id": "paper_003",
+     "claim": "The paper reports that directly fine-tuning SoTA VG methods on the Twitter-GMNER training set yields very low Prec@0.5 (21.87% and 9.23%), motivating the VE module.",
+     "quote": "Our experimental results show that when SoTA VG methods are directly fine-tuned using the Twitter-GMNER training set [21], these methods achieve Prec@0.5 scores of 21.87% [32] and 9.23% [29] on the Twitter-GMNER test set.",
+     "chunk_ids": [
+      "paper_003_c0072"
+     ],
+     "page_start": 8,
+     "page_end": 8,
+     "value": null,
+     "supersedes": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-research-agent"
+version = "0.1.0"
+description = "面向本地学术论文的可追溯研究 Agent"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.0,<3",
+    "pydantic>=2.7,<3",
+    "python-dotenv>=1.0,<2",
+    "pymupdf>=1.24,<2",
+    "numpy>=2,<3",
+    "sentence-transformers>=5,<6",
+    "langgraph>=1.2,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "live: 需要真实 API，默认不运行（用 -m live 显式执行）",
+]
